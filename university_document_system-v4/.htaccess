@@ -1,0 +1,9 @@
+# Dùng khi hosting trỏ thẳng vào thư mục project: chuyển mọi request vào public
+Options -Indexes
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+<IfModule !mod_rewrite.c>
+    Require all denied
+</IfModule>
