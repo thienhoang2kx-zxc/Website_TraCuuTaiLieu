@@ -1,0 +1,13 @@
+Options -Indexes
+
+<FilesMatch "^(\.env(\..*)?|composer\.(json|lock)|database_hosting\.sql|artisan|chay\.bat|README\.md|HUONG_DAN\.md|DEPLOY_INFINITYFREE\.txt)$">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(app|bootstrap|config|database|resources|routes|storage|vendor)(/|$) - [F,L,NC]
+    RewriteCond %{REQUEST_FILENAME} -f
+    RewriteRule ^ - [L]
+    RewriteRule ^ index.php [L]
+</IfModule>

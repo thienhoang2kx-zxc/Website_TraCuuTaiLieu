@@ -1,0 +1,36 @@
+:root{--navy:#16295c;--blue:#2f66d0;--yellow:#ffc928;--bg:#f3f6fd;--line:#d9e2f5}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,Arial,sans-serif;background:var(--bg);color:var(--navy);line-height:1.5}
+a{color:var(--blue)}
+h2{margin-top:0}
+.thuong-hieu{display:flex;align-items:center;gap:8px;font-weight:800;font-size:22px;text-decoration:none;color:var(--navy)}
+.thuong-hieu img{width:52px;background:#fff;border-radius:10px;padding:2px}
+/* admin: menu dọc bên trái */
+.admin{display:flex;min-height:100vh}
+.admin aside{width:230px;flex-shrink:0;background:var(--navy);padding:18px 14px;display:flex;flex-direction:column;gap:4px}
+.admin aside .thuong-hieu{color:#fff;margin-bottom:18px}
+.admin aside nav a{display:block;color:#dce6ff;text-decoration:none;padding:10px 12px;border-left:4px solid transparent}
+.admin aside nav a:hover,.admin aside nav a.chon{background:#23408a;border-left-color:var(--yellow);color:#fff}
+.admin main{flex:1;padding:28px;min-width:0;overflow-x:auto}
+/* user: menu ngang phía trên */
+.user header{background:#fff;border-bottom:4px solid var(--yellow);padding:10px 24px;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.user header form{margin-left:auto}
+.user main{max-width:1000px;margin:0 auto;padding:28px 16px}
+table{width:100%;border-collapse:collapse;background:#fff;margin-bottom:20px}
+th,td{border:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}
+th{background:#e6edfc}
+input,select,textarea{font:inherit;padding:8px 10px;border:1px solid #b9c8ea;border-radius:8px;max-width:100%;background:#fff;color:inherit}
+button,.nut{font:inherit;font-weight:700;background:var(--blue);color:#fff;border:0;border-radius:8px;padding:8px 16px;cursor:pointer;text-decoration:none;display:inline-block;margin:2px 0}
+button:hover,.nut:hover{background:var(--navy)}
+:focus-visible{outline:3px solid var(--yellow)}
+.the{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:20px}
+.form{max-width:640px}
+.form label{font-weight:700}
+.form input:not([type=date]),.form select,.form textarea{width:100%}
+.ok,.loi{background:#fff;border-left:5px solid #1f9d55;padding:10px 14px;margin-bottom:16px}
+.loi{border-color:#d64545}
+.dang-nhap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:16px}
+.dang-nhap .the{width:360px;text-align:center}
+.dang-nhap img{width:190px}
+.dang-nhap input,.dang-nhap button{width:100%;margin-bottom:12px}
+@media(max-width:700px){.admin{flex-direction:column}.admin aside{width:100%}.admin main{padding:16px}.user main{overflow-x:auto}}
